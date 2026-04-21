@@ -1,0 +1,188 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 70px;
+    width: 100%;
+    border-bottom: 1px solid #E5E5E5;
+    box-sizing: border-box;
+    padding-top: 15px;
+    padding-left: 24px;
+    padding-right: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-ota1{
+    display: flex;
+    gap: 20px;
+    
+}
+
+.logo{
+    height: 29px;
+    width: 188px;
+    margin-top: 5px;
+}
+
+.adres{
+    height: 36px;
+    width: 256px;
+    background: #FC004A;
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    border-radius: 12px;
+    border: none;
+    border: none;
+  
+}
+
+.nav-ota2{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.menu-text{
+    color: black;
+    font-size: 15px;  
+}
+
+.menu{
+    height: 38px;
+    width: 34px;
+    display: none;
+}
+
+.main-img{
+    height: 294px;
+    width:  989px;
+    margin-top: 63px;
+    margin-left: 270px;
+    border-radius: 12px;
+    margin-right: 20px;
+}
+
+.set{
+    font-size: 32px;
+    font-weight: 400;
+    color: black;
+    margin-top: 60px;
+    margin-left: 53px;
+}
+
+.ota{
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-left: 33px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: space-around;
+    gap: 14px;
+}
+.card{
+    height: 391px;
+    width: 235px;
+    box-shadow: 0px 4px 10px  rgba(0,0,0,0.15);
+    border-radius: 15px ;
+    border: 1px solid #e5e5e5; 
+}
+
+.card-img{
+    height: 235px;
+    width: 235px;
+    margin-top: 12px;
+}
+
+.card-text{
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 16px;
+    margin-left: 12px;
+}
+
+.card-price{
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-left: 12px;
+    color: red;
+}
+
+.plus{
+    height: 40px;
+    width: 40px;
+    margin-top: 15px;
+    margin-left: 183px;
+}
+@media only screen and (max-width:768px){
+    .logo{
+        display: none;
+    }
+    .main-img{
+        height: 220px;
+        width: 730px;
+        margin-left: 21px;
+        margin-right: 20px;
+    }
+
+    .card{
+        height: 315px;
+        width: 211px;
+    }
+    .card-img{
+        height: 183px;
+        width: 183px;
+    }
+    .card-text{
+        font-size: 17px;
+    }
+    .plus{
+        margin-left: 163px;
+        margin-top: 8px;
+    }
+}
+
+@media only screen and (max-width:576px){
+    .menu{
+        display: flex;
+    }
+
+    .menu-text{
+        display: none;
+    }
+
+    .main-img{
+        height: 205px;
+        width: 420px;
+        margin-left: 55px;
+        margin-right: 20px;
+    }
+
+    .card{
+        height: 313px;
+        width: 173px;
+    }
+
+    .card-img{
+        height: 173px;
+        width: 173;
+    }
+
+    .card-text{
+        font-size: 14px;
+    }
+
+    .plus{
+        margin-left: 120px;
+        margin-top: 7px;
+        height: 32px;
+        width: 32px;
+    }
+}
+
+
